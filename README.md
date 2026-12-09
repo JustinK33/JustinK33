@@ -58,6 +58,6 @@ I built it to learn the orchestration and streaming split firsthand, and it taug
 
 ## 📫 Connect
 
-Email: justinkong.dev@gmail.com
-Portfolio: [justinkong.app](https://justinkong.app/)
-LinkedIn: [linkedin.com/in/justin-hkong](https://linkedin.com/in/justin-hkong)
+Email: justinkong.dev@gmail.com <br>
+Portfolio: [justinkong.app](https://justinkong.app/) <br>
+LinkedIn: [linkedin.com/in/justin-hkong](https://linkedin.com/in/justin-hkong) <br>
